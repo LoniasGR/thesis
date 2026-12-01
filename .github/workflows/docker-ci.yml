@@ -42,4 +42,4 @@ jobs:
           context: applications/human-evaluation
           file: applications/human-evaluation/Containerfile
           push: true
-          tags: ${{ env.REGISTRY }}/loniasgr/${{ env.IMAGE_NAME }}:latest
+          tags: ${{ env.REGISTRY }}/loniasgr/${{ env.IMAGE_NAME }}:${{ env.GITHUB_SHA }}

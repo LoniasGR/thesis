@@ -1,6 +1,6 @@
 FROM node:26 AS frontend
-ARG VITE_API_URL=https://thesis.lavdelas.me
-ENV VITE_API_URL=$VITE_API_URL
+ARG VITE_API_HOST=https://thesis.lavdelas.me/api
+ENV VITE_API_HOST=$VITE_API_HOST
 
 WORKDIR /frontend
 COPY frontend/package*.json ./
