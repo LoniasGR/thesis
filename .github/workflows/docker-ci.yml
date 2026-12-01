@@ -39,7 +39,7 @@ jobs:
         id: push
         uses: docker/build-push-action@f2a1d5e99d037542a71f64918e516c093c6f3fc4
         with:
-          context: /applications/human-evaluation
-          file: /applications/human-evaluation/Containerfile
+          context: applications/human-evaluation
+          file: applications/human-evaluation/Containerfile
           push: true
-          tags: latest
+          tags: ${{ env.REGISTRY }}/${{ github.repository }}/${{ env.IMAGE_NAME }}:latest
