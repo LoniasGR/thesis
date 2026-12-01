@@ -1,5 +1,4 @@
 from datetime import UTC, datetime
-from enum import Enum
 from uuid import UUID, uuid4
 
 from sqlmodel import JSON, CheckConstraint, Column, Field, SQLModel, UniqueConstraint
@@ -13,14 +12,30 @@ class SampledDialogue(SQLModel, table=True):
     random_suggestion: str = Field(nullable=True)
     popularity_suggestion: str = Field(nullable=True)
     llm_suggestion: str = Field(nullable=True)
-    source_choice: str = Field(nullable=True)
-    source_choice_reason: str = Field(nullable=True)
+    choice: str = Field(nullable=True)
+    choice_reason: str = Field(nullable=True)
+    choice_strategy: str = Field(nullable=True)
+    choice_suggestion: str = Field(nullable=True)
 
 
 class AnonymousEvaluator(SQLModel, table=True):
     id: UUID = Field(default_factory=uuid4, primary_key=True)
     public_token: UUID = Field(default_factory=uuid4, unique=True, index=True)
     created_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
+
+
+class Suggestion(SQLModel):
+    type: str
+    text: str
+    intent: str
+
+
+class SingleEvaluation(SQLModel):
+    presentation_id: UUID
+    dialogue_id: UUID
+    dialogue: str
+    goal: str
+    suggestions: list[Suggestion]
 
 
 class Evaluation(SQLModel, table=True):
@@ -40,8 +55,8 @@ class Evaluation(SQLModel, table=True):
         index=True,
     )
     choice: str = Field(nullable=False)
-    choice_reason: str = Field(nullable=True)
-    relevance_score: int = Field(nullable=True)
+    choice_reason: str | None = Field(nullable=True)
+    relevance_score: int | None = Field(nullable=True)
     no_good_option: bool = Field(default=False, nullable=False)
     created_at: datetime = Field(
         default_factory=lambda: datetime.now(UTC), nullable=False

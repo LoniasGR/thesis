@@ -36,9 +36,9 @@ SMART_SUGGEST_MICROSERVICE_URL = utils.envOrDefault(
 )
 
 client = None
-evaluation_model = utils.envOrDefault("LLM_MODEL", "gemini/gemini-3.5-flash-lite")
-# evaluation_model = "gpt-6-luna"
 conversation_model = "gpt-6-luna"
+suggestion_model = "gemini/gemini-3.5-flash-lite"
+evaluation_model = "claude-sonnet-5-5"
 rasa = rasa_client.RasaClient()
 apiKey = utils.envOrDefault("LLM_API_KEY", "sk-_grQ-NZgU07zilTCwlzJkQ")
 
@@ -191,7 +191,7 @@ def get_generated_suggestion(dialogue) -> Any:
     if not client:
         return None
     response = client.responses.parse(
-        model=evaluation_model,
+        model=suggestion_model,
         instructions=f"""
         You are a recommendation agent that proposes next topics of discussion 
         based on the previous conversation context. The conversation pool is 

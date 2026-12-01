@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "ansible>=15.1.0",
     "fastapi[standard]>=0.165.0",
     "sqlmodel>=0.0.50",
 ]

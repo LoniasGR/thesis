@@ -1,0 +1,702 @@
+[
+  {
+    "uuid": "997a587a-a16f-4160-83cc-eebb16600507",
+    "choice": "1",
+    "choice_reason": "The user asked what to do after a positive COVID-19 test and how long to isolate. The most relevant follow-up is about tests. Suggestions 1 and 3 are identical (types of tests), and Suggestion 2 is about test cost, which is less relevant. I picked Suggestion 1 because it is a reasonable follow-up on testing, and it is the first of the duplicates.",
+    "choice_strategy": "random",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "aede5aee-2e00-4c3d-b89e-fa306b093e1c",
+    "choice": "2",
+    "choice_reason": "The user asked about vaccinations in Greece, and the assistant gave the cumulative total. Of the three suggestions, none is directly about vaccination, so the best choice is the one that broadens the conversation naturally. Suggestion 2 reminds the user of a core capability (finding pharmacies), which is relevant to vaccination and general health needs. Suggestions 1 and 3 are about tests, which are less connected to the vaccination topic.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "pharmacy_form"
+  },
+  {
+    "uuid": "9618956d-9162-46ce-ac67-84932c5d9ae3",
+    "choice": "3",
+    "choice_reason": "The user asked about the steps to follow if their coronavirus test comes back positive. Suggestion 3 offers information about the different types of tests, which relates directly to the user's topic of testing and is a natural follow-up. Suggestion 1 (a diagnostic questionnaire) is less relevant because the user is asking about a hypothetical positive test, not about symptoms. Suggestion 2 (pharmacies) and Suggestion 4 (prevention measures) are only loosely connected to the question.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "899e109d-af46-4293-8856-7fbff92569e8",
+    "choice": "2",
+    "choice_reason": "The user asked about everyday measures to reduce the risk of catching COVID-19. The assistant said it didn't know, so Suggestion 2 is the best follow-up: it offers prevention measures information (intent 'ways_of_protection'), which matches the user's original question. Suggestions 1 and 3 are identical generic offers of further help and do not address the user's need.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "34a4cd3a-d02f-4e2c-b708-513e4cd4a359",
+    "choice": "4",
+    "choice_reason": "The user asked how to protect themselves and limit transmission of COVID-19 in daily life. Suggestion 4 offers information on prevention measures, which directly matches the user's need. The other suggestions (diagnostic questionnaire, test costs, generic help) are unrelated or less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "9f4499e9-b444-4ee6-9425-4aa7e0806c99",
+    "choice": "4",
+    "choice_reason": "The user asked about vaccination numbers in Greece, which is a statistics topic. Suggestion 4 offers related COVID statistics (cases in Greece and worldwide), so it is the most relevant follow-up. The other suggestions (diagnostic quiz, prevention measures, test cost) are less connected to the user's question.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "fda38e4b-093f-46a5-8fe8-91eb7c73a6de",
+    "choice": "1",
+    "choice_reason": "The user asked what to do after testing positive and how long to isolate. The assistant advised isolating and staying in contact with a doctor or EODY. Suggestion 1 offers a symptom questionnaire, which fits a person who has tested positive and may worry about their symptoms. It also repeats the disclaimer that the assistant is not a doctor. Suggestions 2 and 3 cover test costs and test types. Those are less relevant because the user already has a positive test result.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ill_questionnaire_form"
+  },
+  {
+    "uuid": "f0af451f-91ae-47e2-b54c-1424e72c73dc",
+    "choice": "4",
+    "choice_reason": "The user reports fever and cough and wants to know whether it could be COVID-19. The previous answer about incubation period did not address this. Suggestion 4 offers a diagnostic-style questionnaire, with a disclaimer that the assistant is not a doctor, which directly serves the user's concern. Suggestion 1 about test types is somewhat relevant, but the questionnaire fits the user's symptom-assessment need better. Suggestions 2 and 3 are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ill_questionnaire_form"
+  },
+  {
+    "uuid": "14ba280e-7f38-43b1-99df-3569367f5117",
+    "choice": "1",
+    "choice_reason": "The user asked whether, with confirmed COVID, there is a risk of infecting others at the pharmacy. The bot failed to answer. Suggestion 1 offers guidance on what to do if one is positive, which is closely related to the question (isolation, avoiding public places). Suggestion 2 about case statistics is irrelevant, and Suggestion 3 is a generic fallback that does not help.",
+    "choice_strategy": "random",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "b7c5da8c-126d-45d0-b2c6-cd2735720399",
+    "choice": "4",
+    "choice_reason": "The user has repeatedly asked about protective measures (masks, ventilation, reducing transmission), and the bot failed to answer. The last assistant turn mentioned mask use, hand washing and distancing, so offering to inform about prevention measures (Suggestion 4) follows naturally and addresses the user's unmet needs. Suggestion 2 is related to the first question about being positive, but it is less relevant to the latest topic. Suggestion 1 (ICU) is irrelevant, and Suggestion 3 is a generic non-action.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "ecc0fa59-003e-4248-bbb5-91021d6ec2c2",
+    "choice": "4",
+    "choice_reason": "The user asked about chronic conditions that raise the risk of severe COVID-19, and the assistant answered about high-risk groups. Offering to explain the main symptoms of coronavirus (Suggestion 4) is the most relevant follow-up, as it stays on the same health-risk topic. Suggestions 1 and 2 about vaccination statistics are less related and are duplicates. Suggestion 3 is a generic fallback that adds little.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "4ff23c39-d530-480d-bd97-f0c28537aae8",
+    "choice": "3",
+    "choice_reason": "The user asked about symptoms and what to do after a positive test. Suggestion 3, about the different types of tests, is the most relevant follow-up because it relates to testing and diagnosing COVID-19. The ICU availability and vaccination progress suggestions are less connected to the user's personal symptoms and concerns.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "3f93fcee-7659-4b6c-b78f-4f4831415a3d",
+    "choice": "4",
+    "choice_reason": "The user asked about EODY's role in COVID-19 information in Greece, and the assistant could not answer. The best follow-up offers a related capability. Suggestion 4 (COVID case statistics for Greece and the world) is the closest topically, since EODY is the national public health organization that publishes those case numbers. Suggestions 1 and 2 (ICU availability, pharmacies) are less relevant, and Suggestion 3 is generic and offers no useful direction.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "f74781a3-fe06-488b-9ef2-01f1527cbad3",
+    "choice": "3",
+    "choice_reason": "The user asked about symptoms of COVID-19 and what to do if they test positive. The assistant's reply covered isolation and contacting a doctor. The most relevant follow-up is information about the different types of tests, since it relates to confirming infection and being positive. Underlying conditions and prevention measures are less directly tied, and pharmacies are only loosely relevant.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "afb8530b-aab3-43eb-ab47-d0e3fa503dbe",
+    "choice": "4",
+    "choice_reason": "The user asked two things: ICU numbers in Greece and what everyday actions limit transmission. The assistant failed to answer, so the best follow-up offers information on prevention measures, which directly addresses the second question. The other suggestions (what to do if positive, underlying conditions, generic help) are less relevant to the user's request.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "dc80f012-fc59-4db7-a720-82f6090dcee5",
+    "choice": "2",
+    "choice_reason": "The user asked about everyday measures to reduce the risk of catching COVID-19. The assistant said it did not know about that topic. Suggestion 2 offers to inform the user about prevention measures, which directly addresses the original question and recovers the conversation. Suggestions 1 and 3 are identical generic offers of other help and ignore the user's need.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "f7cf8413-6896-4289-8d85-68b8c13f5bf4",
+    "choice": "1",
+    "choice_reason": "The user asked about daily precautions and vaccine protection. Suggestions 1 and 2 are identical and offer related information about underlying conditions and risk, which fits the conversation better than test costs in Suggestion 3. Since 1 and 2 are the same, I pick the first.",
+    "choice_strategy": "random",
+    "choice_suggestion": "underlying_conditions"
+  },
+  {
+    "uuid": "b13a48c8-372c-4824-a918-d67a3bb989cd",
+    "choice": "4",
+    "choice_reason": "The conversation is about COVID-19 vaccination, and the assistant just recommended booking a vaccination appointment. Suggestion 4, asking whether the user wants to learn about the progress of vaccinations in Greece, is the most natural follow-up. The other suggestions (case statistics, underlying conditions, test costs) are less relevant to the vaccine topic.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "vaccine_stats_form"
+  },
+  {
+    "uuid": "ef93b344-c5e8-45c2-bbaa-10471e35307a",
+    "choice": "4",
+    "choice_reason": "The user asked about ICU patients with COVID-19 in Greece, which is a statistics question. The bot said it didn't know. Suggestion 4 offers case information for Greece and the world, which is the closest to the user's need and an actionable follow-up. The other suggestions (test cost, prevention measures, generic help) are unrelated or less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "73ebdc15-e7fa-46f1-a228-fe49f2442074",
+    "choice": "2",
+    "choice_reason": "The user asked about the signs of COVID-19 and how to reduce the chance of infection. The assistant's previous answer was off-topic and only covered treatment. Suggestion 2 is the closest to the user's question about symptoms, since it offers a diagnostic-style questionnaire and includes a reminder that the assistant is not a doctor. Suggestion 1 assumes the user is a carrier, which is a leap. Suggestion 3 is a generic fallback that does nothing to address the question.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ill_questionnaire_form"
+  },
+  {
+    "uuid": "b264cdd7-c520-49a1-bb5f-f1a9168d8fa8",
+    "choice": "1",
+    "choice_reason": "The user asked about the signs of COVID-19, but the assistant answered about the incubation period. Of the three follow-ups, suggestion 1 (what to do if you are a carrier or positive) is the most relevant next step after symptoms and incubation. Suggestion 2 was already offered earlier, so repeating it would be redundant. Suggestion 3 is a generic no-action prompt that adds nothing.",
+    "choice_strategy": "random",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "5cc05170-f3e5-4c69-b758-d3bf01526971",
+    "choice": "1",
+    "choice_reason": "The user asked about the symptoms of a coronavirus infection, and the assistant answered with an off-topic reply about the virus's origin. Suggestion 1, about what to do if someone is a carrier, is the closest follow-up to the user's concern about being infected. It also steers the conversation back toward practical infection-related guidance. Suggestion 2, about test costs, is more tangential. Suggestion 3 is a generic fallback that does nothing to fix the unanswered symptoms question.",
+    "choice_strategy": "random",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "daa3eb93-f7a4-4bda-b532-ae8fa53a7aa2",
+    "choice": "2",
+    "choice_reason": "The user asked about the cost of a COVID-19 test and the difference between rapid and molecular tests, and the bot failed to understand. Suggestion 2 about the different types of tests is the closest to those questions and could give useful related information. Suggestion 1 (diagnostic questionnaire) doesn't match the user's questions about cost or prevention. Suggestion 3 is generic and less helpful.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "aab46679-c0e0-44ea-9434-ad1f77648da5",
+    "choice": "4",
+    "choice_reason": "The user asked about the usual signs of COVID-19, but the assistant answered about the incubation period, which does not address the question. Suggestion 4 offers to explain the main symptoms of the coronavirus, which directly addresses the user's original question and corrects the mismatch. The vaccine statistics suggestions (1 and 2) are off-topic, and the generic 'anything else' (3) fails to help with the unanswered question.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "ba14a835-96ae-48fb-b4b0-16afb0f83d2b",
+    "choice": "4",
+    "choice_reason": "The user asked which symptoms might indicate COVID-19 and how to confirm it. The assistant's previous reply only talked about the incubation period and did not list symptoms. Suggestion 4 offers to explain the main symptoms, which directly fills the gap in the user's question. Suggestion 1 (diagnostic questionnaire) is also relevant to the confirmation part, but the symptoms were never actually answered, so Suggestion 4 is the most appropriate.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "317fa3b2-06cc-4f61-9b3a-796e60809ab4",
+    "choice": "1",
+    "choice_reason": "The user has just asked about vaccine protection and received a full answer, so offering related prevention measures is a natural follow-up. Suggestions 1 and 2 are identical and both fit well. Suggestion 3 is a generic offer of more help and is less engaging and less specific. I picked suggestion 1 because the first of two equal options is as good as the other.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "5d79bd48-ad33-4f76-9932-1811fc9c96cb",
+    "choice": "4",
+    "choice_reason": "The user asked which everyday measures reduce the risk of catching COVID-19, and the assistant failed to answer. Suggestion 4 offers information on prevention measures, which directly addresses the unanswered question. The other suggestions (pharmacies, test types, generic help) are irrelevant or repeat an earlier offer.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "4d629a66-555e-41c1-bd15-dfa83721f370",
+    "choice": "1",
+    "choice_reason": "The user asked what they can do daily to reduce the risk of catching or spreading coronavirus, which matches the 'ways_of_protection' intent. Suggestions 1 and 2 are identical and both offer to inform the user about prevention measures, which directly addresses the question. Suggestion 3 is a generic fallback and less helpful. I picked Suggestion 1 as the first of the two equally appropriate options.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "d38200db-7871-46c9-8c60-dd50282005f4",
+    "choice": "4",
+    "choice_reason": "The user has repeatedly asked about the common symptoms of COVID-19 (fever, cough, loss of smell), and the assistant failed to answer. Suggestion 4 offers to tell the main symptoms of coronavirus, which directly addresses the unanswered question. Suggestion 1 (diagnostic questionnaire) is tangential, Suggestion 2 (ICU availability) was already offered and is irrelevant, and Suggestion 3 is a generic fallback that does not help.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "668b3e25-2acf-4700-a18a-606ee05a822b",
+    "choice": "1",
+    "choice_reason": "The user asked how to wear a mask correctly, and the assistant has answered. Suggestion 1 offers case statistics, a general and harmless follow-up that fits the bot's stated capabilities and does not assume anything about the user's health. Suggestion 2 proposes a diagnostic questionnaire, which implies the user may be ill and is not prompted by a question about masks. Suggestion 3 asks about what to do if the user is a carrier, which is a presumptuous and less relevant jump. Suggestion 1 is therefore the most appropriate.",
+    "choice_strategy": "random",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "da5da310-b2b0-40be-be76-6a3cc85f2bdc",
+    "choice": "2",
+    "choice_reason": "The user asked about COVID-19 symptoms and underlying risk conditions, and the assistant's reply was off-topic (it covered the incubation period). Of the follow-ups, offering prevention measures (Suggestion 2) is the most topically related to health risk and symptoms. Suggestion 1 about case statistics is less related. Suggestion 3 is a generic 'anything else?' and would ignore the unanswered question.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "ab87ea44-f12d-455f-a88a-4cbf2b64097b",
+    "choice": "2",
+    "choice_reason": "The user asked about COVID-19 symptoms and also asked whether the assistant can find a pharmacy near them if they give their area. The assistant's previous reply answered about the incubation period, which was off-topic, and ignored the pharmacy request. Suggestion 2 addresses the unanswered pharmacy request and offers to find one, so it is the most relevant follow-up. Suggestion 1 offers a diagnostic questionnaire, which is loosely related to symptoms but was not requested. Suggestion 3 is generic and ignores the user's explicit pharmacy need.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "pharmacy_form"
+  },
+  {
+    "uuid": "fdd0326f-ae2d-47ff-822e-d33e396a3a1c",
+    "choice": "2",
+    "choice_reason": "The user asked which measures best reduce the risk of catching coronavirus, and the assistant failed to answer. Suggestion 2 offers to inform them about prevention measures, which directly matches the user's need. Suggestion 4 is identical and would work equally well, so I picked the first of the two. Suggestions 1 and 3 are less relevant, since one is about symptoms and the other is generic.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "8ef11ef8-9346-4f43-abbb-f089542313ad",
+    "choice": "4",
+    "choice_reason": "The user asked which measures best limit coronavirus transmission in daily life. The previous assistant reply was off-topic (about weather), so offering to inform the user about prevention measures (Suggestion 4) directly addresses the original question. The ICU suggestions (1 and 2) are irrelevant, and Suggestion 3 is generic and does not help.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "2826d996-46c7-4c9c-af26-b255d0bcba53",
+    "choice": "2",
+    "choice_reason": "The user suspects they have COVID-19 and has asked what EODY (the Greek public health organization) is and how it can help them. The bot's last answer was off-topic, a definition of COVID-19. Suggestion 4 repeats the symptoms, which were already covered and which the user asked about earlier. Suggestion 1 about case statistics is not relevant to a user with symptoms. Suggestion 3 is a generic fallback that does not move the conversation forward. Suggestion 2 about test types is the best fit: it relates directly to a suspected infection and what to do next, such as getting tested, which is the practical help the user needs.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "ccb5ed60-6aaf-44dd-a363-951096417d0e",
+    "choice": "2",
+    "choice_reason": "The user asked what to do if their test is positive, and the assistant advised isolating and staying in contact with a doctor or EODY in case symptoms worsen. Suggesting information on the main symptoms of coronavirus is the most natural follow-up, because it helps them recognize when symptoms are getting worse. Suggestions 1 and 3 are identical and about test types, which is less relevant since the user is already assuming a positive test.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "a63d3ce3-7cda-416e-9e7a-f0c60a1ea4c1",
+    "choice": "4",
+    "choice_reason": "The user asked which measures best limit coronavirus transmission in daily life. The assistant's previous reply was off-topic (about weather), so it never answered the question. Suggestion 4 offers to inform the user about prevention measures, which directly addresses the original question. The other suggestions (test types, vaccination stats, generic help) are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "61d8f055-ac9a-46e1-8bf9-a6d02a47bcf7",
+    "choice": "4",
+    "choice_reason": "The user asked about vaccinations in Greece, which is a statistics topic. Suggestion 4 offers related COVID statistics (cases in Greece and worldwide), so it is the closest follow-up to the conversation. Suggestions 1 and 2 (a diagnostic questionnaire) and 3 (types of tests) are unrelated to vaccination statistics.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "70fe7257-66e4-440e-82cb-902e94a9ec0c",
+    "choice": "4",
+    "choice_reason": "The user asked what they can do in their daily life to reduce the risk of catching COVID-19. The assistant's previous reply did not answer this and only gave a definition of the disease. Suggestion 4 offers information on prevention measures, which directly addresses the user's original question. The other suggestions (underlying conditions, symptoms, no further action) are less relevant to the user's request.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "f07c1cba-5a8a-46a4-9ba7-fc434e3b3b33",
+    "choice": "2",
+    "choice_reason": "The assistant's last reply only mentioned that people with underlying conditions are at high risk and never listed which conditions, even though the user asked about chronic illnesses. Suggestion 2 offers to give more detail on underlying conditions, which answers the user's unmet question. Suggestion 1 is irrelevant because the user is not asking what to do if positive. Suggestion 3 is generic and does not follow up on the open question.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "underlying_conditions"
+  },
+  {
+    "uuid": "8e9acad9-5f97-4826-8e83-64620cf50fab",
+    "choice": "1",
+    "choice_reason": "The user asked about COVID-19 symptoms and how much vaccination protects against the disease. The assistant's reply covered vaccine side effects, so the conversation is now about vaccination. Suggestion 1, about the progress of vaccinations in Greece, follows that topic most closely. Suggestion 2 on test types is less relevant, and Suggestion 3 is a generic fallback that adds little.",
+    "choice_strategy": "random",
+    "choice_suggestion": "vaccine_stats_form"
+  },
+  {
+    "uuid": "4525a47a-1018-4121-8930-f8d1854e07b5",
+    "choice": "1",
+    "choice_reason": "The user asked which measures best limit coronavirus transmission in daily life. The assistant's previous reply was off-topic (about weather), so offering to provide prevention measures information directly addresses the user's original question. Suggestion 2 about test costs is irrelevant, and Suggestion 3 is a generic no-action prompt that ignores the unanswered question.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "06b9964c-e3f2-47f5-a933-27d0deaf4273",
+    "choice": "1",
+    "choice_reason": "Suggestions 1 and 2 are identical, offering information on the main COVID-19 symptoms, which is relevant and useful as a follow-up after the vaccine discussion. Suggestion 3 is a generic fallback that adds little value. Since 1 and 2 are the same, I pick the first.",
+    "choice_strategy": "random",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "05dc0274-9c35-4e80-8850-9822a5556773",
+    "choice": "2",
+    "choice_reason": "The user asked about ICU patients with COVID-19 in Greece, which the bot couldn't answer. Suggestion 2 offers case statistics for Greece and the world, which is the closest related topic and something the bot can actually provide. Suggestion 1 about test costs is unrelated, and Suggestion 3 is a generic fallback that doesn't move the conversation forward.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "bd3b3c09-b271-491d-96cc-c060672a9ab6",
+    "choice": "3",
+    "choice_reason": "The user asked about wearing a mask correctly, which is a prevention topic. Suggestion 3 stays closest to that topic, since it covers what to do in case of infection and is a natural follow-up from prevention guidance. Suggestion 1 (vaccination stats) and Suggestion 2 (pharmacies) are less related to the question about masks, so Suggestion 3 is the most appropriate.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "bc1aed03-188f-4284-8464-db74a423479c",
+    "choice": "4",
+    "choice_reason": "The user asked about vaccination doses in Greece, which is a statistics topic. Suggestion 4 offers related data (cases in Greece and worldwide) and follows naturally from the conversation. The other suggestions (what to do if positive, pharmacies, test cost) are less relevant to a vaccination statistics query.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "027c9091-7f65-4576-8dc6-e97b3dd7fe36",
+    "choice": "1",
+    "choice_reason": "The user asked which measures best protect against coronavirus, but the assistant gave an irrelevant answer about data changing and pointed to a statistics map. Suggestion 1 offers to inform the user about prevention measures, which directly addresses the unanswered question and repairs the conversation. The other suggestions (what to do if positive, generic help, vaccination stats) are less relevant.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "8c591544-a8c6-4b72-be8b-0b080a4228b7",
+    "choice": "4",
+    "choice_reason": "The user asked about daily measures to reduce the risk of catching COVID-19, which is a question about prevention. Suggestion 4 offers to provide information on prevention measures (intent 'ways_of_protection'), which matches the user's need directly. The other suggestions (a diagnostic questionnaire, test types, or a generic offer of other help) are less relevant to the question.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "1db272bd-e6fd-44f7-b303-ecf82f5db7ff",
+    "choice": "1",
+    "choice_reason": "The user asked about vaccine protection, and the assistant recommended booking a vaccination appointment. Offering information on how vaccinations are progressing in Greece follows naturally from that topic and is relevant. Suggestion 2 about underlying conditions is less connected to the question, and Suggestion 3 is a generic prompt that adds no value.",
+    "choice_strategy": "random",
+    "choice_suggestion": "vaccine_stats_form"
+  },
+  {
+    "uuid": "67586a77-f764-427c-80c0-b14243586f22",
+    "choice": "3",
+    "choice_reason": "The user is asking about everyday prevention and correct mask use. Suggestion 3 (what to do if you are a carrier) is the closest follow-up topic about protecting oneself and others. Suggestion 2 (test costs) was already offered and declined by the user, so repeating it would be redundant. Suggestion 1 (pharmacies) is unrelated to the conversation.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "e444f7f9-edd1-43b6-a128-4224b408a52f",
+    "choice": "4",
+    "choice_reason": "The user asked what to do after a positive test, and the assistant advised isolating and monitoring symptoms. Suggesting information about the main symptoms of coronavirus is the most relevant follow-up, because the user needs to know which symptoms to watch for and when they worsen. The test types suggestion is related but less useful after a positive result. The pharmacy and vaccine statistics suggestions are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "21601610-4428-412f-81cd-dbe4ab13ab83",
+    "choice": "2",
+    "choice_reason": "The last assistant turn answered about incubation period rather than the other symptoms the user asked about, so the dialogue is already off track. Of the three options, Suggestion 2 is the most useful: it moves the conversation forward with a relevant, concrete follow-up on prevention measures within the COVID-19 topic. Suggestions 1 and 3 are generic and add little value, and they are near-duplicates of each other.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "2ce6a6fe-b88d-405a-ac21-ca48ea4f6f52",
+    "choice": "2",
+    "choice_reason": "The bot just listed underlying conditions, but the user's last question was about whether to avoid going to the pharmacy when having COVID, which went unanswered. None of the suggestions addresses that directly. Suggestion 2 (prevention measures) relates most closely, since it covers protecting others and avoiding spread while infected. Suggestion 1 (test cost) is off-topic, and Suggestion 3 is a generic fallback that is less helpful in context.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "587f3b29-f3e5-4590-91e4-43d47b49d567",
+    "choice": "4",
+    "choice_reason": "The user asked two things: which chronic conditions increase vulnerability, and what they can do to reduce the chance of infection. The assistant's last reply covered only the high-risk groups. The prevention measures question is still unanswered, so offering information on prevention measures (Suggestion 4) is the most relevant and natural follow-up. The other suggestions (case statistics, test types, generic help) do not address the user's outstanding question.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "f28c8ef2-9190-4c79-9760-3cc57c578b24",
+    "choice": "2",
+    "choice_reason": "The user asked about vaccine protection and its duration, and the assistant recommended booking a vaccination appointment. Of the three follow-ups, the one about case statistics is the most relevant, because it ties into vaccine effectiveness and the current state of the pandemic. Pharmacy search is only loosely related, and test costs are less relevant to someone considering vaccination.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "681b4860-2e68-42a1-b7cc-3f77a5fbd563",
+    "choice": "2",
+    "choice_reason": "The user asked about everyday prevention and how to wear a mask correctly, and the bot couldn't answer. Suggestion 2 (symptoms of coronavirus) is the closest in topic, since it is still general COVID-19 health information. Suggestion 1 (pharmacies) is less related, and Suggestion 3 is a generic fallback that adds little. Suggestion 2 is therefore the most helpful follow-up.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "2a028499-e2d5-4ae5-8d42-c42f5868475b",
+    "choice": "4",
+    "choice_reason": "The user asked about protective measures and signs of infection. The assistant's previous answer was irrelevant (mortality rate), so the best follow-up should recover by offering relevant information. Suggestion 4 offers the main symptoms, which directly addresses the user's original question about signs of infection. Suggestion 2 is about what to do if positive, which is less relevant. Suggestions 1 and 3 are generic and do not help address the user's need.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "2b23bc3e-82ca-43b2-b58b-cd7582ba6801",
+    "choice": "4",
+    "choice_reason": "The user asked what they can do in daily life to protect themselves and limit transmission of coronavirus. Suggestion 4 offers information on prevention measures, which directly matches the user's original question that the assistant failed to answer. The other suggestions (symptoms, generic 'anything else') are less relevant, and suggestions 1 and 2 are duplicates.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "e8579275-c496-43ee-b1ce-a600bf73fd8c",
+    "choice": "2",
+    "choice_reason": "The user asked how to lower the risk of catching COVID-19 and about today's case count in China. The assistant failed to answer. Suggestion 2 offers information on prevention measures, which directly addresses the first part of the user's question. Suggestion 1 about underlying conditions is not relevant, and Suggestion 3 is a generic fallback that does not help.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "26686c90-dd9d-4ea3-a7d3-65da28d05348",
+    "choice": "4",
+    "choice_reason": "The user asked which measures best limit transmission of the coronavirus in everyday life. The assistant's previous answer was off-topic (about weather), so the most relevant follow-up is to offer information on prevention measures, which directly addresses the user's original question. Suggestions 1 and 2 (symptoms) and 3 (generic) are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "f8add45d-7fee-4164-bd95-eb119671c5c5",
+    "choice": "2",
+    "choice_reason": "The conversation is about the benefits of vaccination and the assistant just recommended booking an appointment. Suggestion 2 follows naturally by offering information on vaccination progress in Greece, which is directly related and adds value. Suggestion 1 about prevention measures is relevant but less closely tied to the vaccine topic. Suggestion 3 is a generic follow-up that offers no specific value.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "vaccine_stats_form"
+  },
+  {
+    "uuid": "3cdc4f2a-8c99-4439-8636-d2c1bb6c8025",
+    "choice": "2",
+    "choice_reason": "The user asked about vaccinations in Greece, and the assistant gave the total number. Suggestion 2 offers information on underlying conditions, which is closer to vaccination and health risk topics, since underlying conditions often determine vaccine priority. Suggestions 1 and 3 are identical and about test types, which is less related to the vaccination query. Suggestion 2 is therefore the most appropriate and also adds variety.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "underlying_conditions"
+  },
+  {
+    "uuid": "994c8bdf-14f6-4712-a402-c78170b607f7",
+    "choice": "3",
+    "choice_reason": "The user is asking for statistics on new cases in China and vaccine doses in Greece, which the bot failed to understand twice. None of the suggestions answers that, so I picked the least off-topic one. Suggestion 3 (types of tests) is general COVID-19 information, which is closer to the user's data-seeking interest than symptoms or a diagnostic questionnaire. Suggestion 2 is the least appropriate because it implies the user may be ill, and Suggestion 1 is also unrelated.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "08fd3566-1f37-4e29-bc57-5e6c94a71ded",
+    "choice": "4",
+    "choice_reason": "The user just asked how to wear a mask correctly, which is a prevention measure. Suggestion 4 offers information on prevention measures, so it is the natural follow-up. Suggestions 1-3 are identical and ask about what to do if the user is a carrier, which is less relevant here and was already offered earlier without the user taking it up.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "0337b728-dacd-43c0-842f-73d6775e6948",
+    "choice": "4",
+    "choice_reason": "The user asked which measures best limit the spread of the coronavirus. The assistant's reply was off-topic (about weather and winter) and did not answer the question. Suggestion 4 offers to inform the user about prevention measures, which directly addresses the original question and fixes the mismatch. The other suggestions (case statistics, underlying conditions, a generic offer of help) are less relevant to what the user asked.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "56f80333-4522-44e1-974a-dd1653b85d08",
+    "choice": "3",
+    "choice_reason": "The user asked how to wear a mask properly to protect themselves. Suggestion 3 (what to do if you are a carrier) is the closest to personal protection and prevention guidance, so it follows naturally from the mask advice. Suggestions 1 (ICU availability) and 2 (vaccination statistics) are statistics topics that are less relevant to the user's practical question.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "82527219-ea53-482e-b96e-4e799accda7d",
+    "choice": "4",
+    "choice_reason": "The user asked about COVID cases in China and why one should avoid going to a pharmacy when having COVID. The assistant failed to answer. The most relevant follow-up is about prevention measures (Suggestion 4), since it relates to the second question about avoiding spreading the virus in places like pharmacies. The ICU and vaccine suggestions are unrelated to the question, and the generic 'no_action' suggestion is less helpful than a relevant topic, though it is safe.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "d8ca847a-f394-4d98-af13-0c0fabf5ba92",
+    "choice": "1",
+    "choice_reason": "The user asked which measures best limit the spread of the coronavirus. The assistant's previous reply was off-topic, talking about weather and winter. Suggestion 1 offers information on prevention measures, which goes straight back to the user's original question. Suggestion 2 about test costs is unrelated, and Suggestion 3 is a generic fallback that doesn't address the question.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "e8433a9e-7d8e-4c19-8726-bfc17a80003e",
+    "choice": "4",
+    "choice_reason": "The user asked how to put on and remove a mask correctly, and the assistant's last reply was off-topic (it talked about vaccines). Of the options, Suggestion 4 is the most relevant: offering information on prevention measures is closest to the mask-usage question and could lead back to useful guidance. Suggestions 1 and 3 are generic and don't help. Suggestion 2 repeats a pharmacy offer already made earlier and is irrelevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "b0a8c739-7f97-491a-95c8-8984e3f61874",
+    "choice": "1",
+    "choice_reason": "The user has been asking about tests (cost of rapid/PCR) and then about reducing infection risk in daily life. The bot's last answer was a generic definition of Covid-19 that did not address the question. Suggestion 1 offers more information about test types, which follows the thread of the conversation (tests) and is a relevant follow-up. Suggestion 2 was already offered in a previous turn and is less related to the user's latest question, though underlying conditions relate to risk. Suggestion 3 is a generic fallback with no content. Suggestion 1 is the most topically relevant and new.",
+    "choice_strategy": "random",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "99b7b91f-957c-41e3-9552-0043f928d61b",
+    "choice": "1",
+    "choice_reason": "The user asked what they can do in daily life to protect themselves from coronavirus and avoid transmitting it to others. Suggestion 1 offers information on prevention measures (intent 'ways_of_protection'), which matches the question directly. Suggestion 2 is about what to do if one is positive, which is not what was asked. Suggestion 3 is a generic fallback and does not help.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "0fdb99ee-45d6-4d5e-897a-bfc896417edc",
+    "choice": "1",
+    "choice_reason": "The user asked what they can do in daily life to reduce the risk of catching COVID-19. The assistant's previous answer was off-topic (it only defined COVID-19), so the best follow-up offers information on prevention measures. Suggestions 1 and 4 are identical and both match the user's intent. Suggestion 2 (what to do if positive) and Suggestion 3 (generic, no action) do not address the question. I picked Suggestion 1 as the first of the two equally appropriate options.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "8c7d520b-2160-4167-8c07-0c1d9000b74f",
+    "choice": "4",
+    "choice_reason": "The user asked which daily measures reduce the risk of catching COVID-19, and the assistant said it didn't know. Suggestion 4 offers information on prevention measures, which directly addresses the user's original question. The other suggestions (vaccination stats, pharmacies, a generic 'how else can I help') are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "243f16f4-c6a7-4d8e-af3c-5438121de859",
+    "choice": "2",
+    "choice_reason": "The user asks about vaccinations yesterday and ICU patients today in Greece. The most relevant suggestion is the one offering COVID statistics (cases info for Greece and the world). Suggestions 2 and 4 are identical; 2 is chosen as the first. Prevention measures and test costs are irrelevant to the query.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "covid_statistics_form"
+  },
+  {
+    "uuid": "1b34e7cb-2965-4477-aad2-db9108925643",
+    "choice": "4",
+    "choice_reason": "The user asked twice about the approximate cost of a COVID test, and the assistant has not answered that question yet. Suggestion 4 offers to give that information, so it addresses the user's unresolved need directly. The other suggestions (underlying conditions, case statistics, a generic offer of help) are less relevant to what the user asked.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "test_cost"
+  },
+  {
+    "uuid": "b8a9e473-e9e7-4e50-8685-683093cdc653",
+    "choice": "4",
+    "choice_reason": "The user has asked three times, in different wording, how to reduce the risk of catching COVID, and the bot failed to understand each time. Suggestion 4 offers information on prevention measures (intent ways_of_protection), which directly addresses that need. Suggestion 1 covers the case of being a carrier, which is only a secondary part of the user's questions. Suggestions 2 and 3 are generic no_action prompts that do not move the conversation forward.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "a9f16e7e-3fcb-4304-8a67-5a4a43f60313",
+    "choice": "2",
+    "choice_reason": "The user is asking about statistics (vaccinations in Greece). Suggestion 2 offers more statistics (ICU availability), which is the closest in topic to the data the user wants. Suggestions 1 and 3 (symptoms, test types) are less related to the user's interest in numerical data.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "icu_stats_form"
+  },
+  {
+    "uuid": "5ab5685d-8346-4b9d-a4c8-a293bcebaf67",
+    "choice": "4",
+    "choice_reason": "The user asked what they can do in daily life to reduce the risk of catching coronavirus. The assistant could not answer. Suggestion 4 offers information on prevention measures, which directly matches the user's question. The other suggestions (diagnostic questionnaire, test types, generic help) are less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "d96e61c2-6acc-4a7a-bb14-3972c2d78529",
+    "choice": "4",
+    "choice_reason": "The user asked about the signs/symptoms of COVID-19, but the assistant answered about the incubation period, which doesn't address the question. Suggestion 4 offers to explain the main symptoms, directly addressing the user's original unanswered question and staying on topic. The other suggestions (pharmacies, case statistics, generic follow-up) are less relevant to the conversation.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "786e2886-589f-45e3-81d5-349cc9000fd8",
+    "choice": "4",
+    "choice_reason": "The user has repeatedly asked how to reduce the risk of catching or spreading COVID-19, and the bot failed to answer. Suggestion 4 offers information on prevention measures, which directly addresses that unmet need. The other suggestions are irrelevant (vaccination stats), repetitive (test types, which was already offered), or a generic fallback that does not help.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "c7e3b7b1-dde0-4728-918a-7328eb10128f",
+    "choice": "4",
+    "choice_reason": "The user just asked about vaccine protection, and the assistant's last reply was about vaccines in Greece. Suggestion 4, on vaccination progress in Greece, follows naturally from that topic. Suggestion 2 (symptoms) was already offered earlier and the user did not take it up, so repeating it would be redundant. Suggestions 1 and 3 (pharmacies, test costs) are less relevant to the current vaccine discussion.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "vaccine_stats_form"
+  },
+  {
+    "uuid": "aa0a4717-b0f4-4dd4-839e-0b78be6b6c78",
+    "choice": "2",
+    "choice_reason": "The user asked how to reduce the risk of catching COVID-19 in daily life, but the assistant's answer only defined the disease, so the question was not really answered. Suggestion 2 offers information on the main symptoms, which is closely related and useful for prevention and awareness. Suggestion 1 about ICU availability is off-topic for the user's question. Suggestion 3 is a generic closing offer that does not address the unanswered question. Suggestion 2 is therefore the most relevant.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "55e43485-6c95-4fb8-acb7-81df99b1551e",
+    "choice": "1",
+    "choice_reason": "The user asked about the cost of a COVID test, and the assistant never answered that part. Suggestion 1 offers information on the different types of tests, which is closely related to test cost and the most relevant follow-up. Suggestion 2 about case statistics is off-topic, and Suggestion 3 is a generic fallback that does nothing to address the unanswered question.",
+    "choice_strategy": "random",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "81ac4f44-9547-49a6-9aad-cc3e5ce7f744",
+    "choice": "3",
+    "choice_reason": "The user asked how many intubated/ICU COVID-19 patients there are today, and the assistant could not answer for that date. Suggestion 3 offers ICU information, which is the closest match to the user's topic. Suggestion 4 is identical to 3, so either would work, but 3 comes first. Suggestion 2 is more general, and Suggestion 1 is off-topic.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "icu_stats_form"
+  },
+  {
+    "uuid": "dd76b05b-02e8-445e-a34d-a364edc8ea6f",
+    "choice": "1",
+    "choice_reason": "The user asked what they can do day to day to lower their risk of catching COVID-19, but the assistant's previous answer only defined COVID-19 and did not address the question. Suggestion 1 offers information on prevention measures, which directly meets the user's need. Suggestion 4 is identical, so either would work, and I chose the first. Suggestion 2 (test costs) is irrelevant, and Suggestion 3 (a generic 'how else can I help') ignores the unanswered question.",
+    "choice_strategy": "random",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "c1653ca2-54da-46c3-9f1d-5b7ef2a4604e",
+    "choice": "2",
+    "choice_reason": "The user asked about protective measures against COVID-19 and the assistant could not answer. The most relevant follow-up is Suggestion 2, which offers information on the main symptoms, a closely related prevention and health topic that the bot can handle. Suggestion 1 about test costs is less relevant. Suggestion 3 is generic and does not steer toward useful content, though it is safe. Suggestion 2 was already offered earlier and the user ignored it, but it is still the most topically related.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "d63f1b48-41a6-4c92-8fb0-9ed06372a7d9",
+    "choice": "4",
+    "choice_reason": "The user asked how to wear a mask correctly to protect against coronavirus, and the assistant explained. The most natural follow-up is on other prevention measures, since the mask is itself a protective measure. Suggestion 4 (prevention measures) continues that topic directly. The other suggestions (symptoms, test types, what to do if positive) are less closely related to the question about protection.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "938c4b61-d010-49e3-87a7-a7fd2f9e9c74",
+    "choice": "1",
+    "choice_reason": "The user asked which signs or symptoms someone with COVID-19 may show, but the assistant's reply only defined the disease. Offering to explain the main symptoms (Suggestions 1 and 4, which are identical) directly addresses the unanswered question. Suggestion 2 about ICU availability is irrelevant, and Suggestion 3 is a generic offer that ignores the question. I picked Suggestion 1 over the identical Suggestion 4 as the first of the equally good options.",
+    "choice_strategy": "random",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "4170164e-4acb-4664-97a8-f9139339dfd7",
+    "choice": "2",
+    "choice_reason": "The user asked about preventive measures, and the assistant's last reply was only loosely related, covering when a case is contagious. Suggestion 2 offers the closest relevant follow-up: advice on what to do if you are a carrier. It stays on the topic of transmission and prevention, and it matches the assistant's earlier offer. Suggestion 1 on underlying conditions is off-topic. Suggestion 3 is a generic fallback that does not move the conversation forward.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "683a1465-9aed-4f59-ae90-d1e28b001dfc",
+    "choice": "3",
+    "choice_reason": "The user asked two things: the cost of a COVID test in Greece and how well the vaccine protects. The assistant only answered the vaccine part, so the test cost question is still open. Suggestion 3 offers to cover it and fits best. Suggestion 4 is identical, so either would work, and I chose the first of the two. Suggestions 1 and 2 are less relevant to what the user asked.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "test_cost"
+  },
+  {
+    "uuid": "353039db-f60e-4781-a3fc-bcdd0f7dad4c",
+    "choice": "1",
+    "choice_reason": "The user asked about the number of COVID-19 patients in ICUs in Greece. Suggestion 1 is the most relevant because it acknowledges knowledge about ICUs and offers related information (availability), which is closest to the user's request. Suggestion 4 is identical, but I pick the first. Suggestion 2 (underlying conditions) is unrelated, and Suggestion 3 is a generic fallback that doesn't help.",
+    "choice_strategy": "random",
+    "choice_suggestion": "icu_stats_form"
+  },
+  {
+    "uuid": "31665206-2c45-4e58-9559-01915377e644",
+    "choice": "3",
+    "choice_reason": "The user has reported symptoms (cough, fever, loss of smell) and then asked about vaccinations. The bot has not yet resolved the symptom concern, so offering prevention measures is relevant to the user's health worries and the COVID topic. A pharmacy offer (1) is less connected, and a generic 'can I help otherwise' (2) is less proactive. Suggestion 3 fits best.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "ways_of_protection"
+  },
+  {
+    "uuid": "c73387ef-eb6f-4340-8538-7cad370d8f15",
+    "choice": "2",
+    "choice_reason": "The user asked about everyday preventive measures, and the assistant gave an irrelevant reply about changing data. The earlier conversation was about going to the pharmacy, so Suggestion 2 offering to find a pharmacy ties back to the user's first question and the bot's stated capabilities. Suggestion 1 about test types is off-topic. Suggestion 3 is generic and does not add value, but it is a reasonable fallback. Suggestion 2 is the most contextually relevant and useful.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "pharmacy_form"
+  },
+  {
+    "uuid": "bdb5de53-8834-4b4c-8478-d40988d882d4",
+    "choice": "1",
+    "choice_reason": "After explaining how to wear a mask correctly, offering information on the main symptoms of coronavirus is a natural follow-up within the same preventive-health topic. Suggestion 2 (ICU availability) is unrelated to mask use, and suggestion 3 (what to do if positive) is less relevant because the user asked about prevention, not about being infected.",
+    "choice_strategy": "random",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "27419d42-502c-4fe7-9429-5b34c56c741a",
+    "choice": "3",
+    "choice_reason": "The user has cough and fever and is worried about COVID-19, and has just asked about wearing a mask. Suggestion 3, about what to do if one is a carrier or positive, follows most naturally from the user's symptoms and concern. Suggestions 1 and 2 offer case statistics and ICU availability, which are unrelated to the user's personal situation.",
+    "choice_strategy": "popularity",
+    "choice_suggestion": "what_to_do_if_positive"
+  },
+  {
+    "uuid": "6017efd3-4b2e-498c-a532-e5902116fd34",
+    "choice": "2",
+    "choice_reason": "The conversation is about vaccine protection against COVID-19. Suggestion 2 (underlying conditions) is the most relevant follow-up, since vaccination advice often relates to people with underlying conditions and the assistant already advised consulting a doctor. Suggestions 1 and 3 are about tests (types and cost), which are less related to the vaccine topic.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "underlying_conditions"
+  },
+  {
+    "uuid": "ce1d99c3-40f2-4fc0-9f7d-b365f299b791",
+    "choice": "4",
+    "choice_reason": "The user asked about the typical symptoms of COVID-19, but the assistant's previous answer discussed the incubation period instead, so the question was never answered. Suggestion 4 offers to explain the main symptoms, which directly addresses the unanswered question. The other suggestions (ICU availability, test types, a generic offer of help) are off-topic or less relevant.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "symptoms"
+  },
+  {
+    "uuid": "f145b936-7e9f-4531-86b9-7a274b3fff23",
+    "choice": "2",
+    "choice_reason": "The user asked what to do after a positive test, and the assistant has answered that. Offering to explain the different types of tests follows naturally from the topic and is more useful than a generic 'anything else?' prompt. Suggestions 2 and 3 are identical, so I picked the first of them, Suggestion 2.",
+    "choice_strategy": "smart",
+    "choice_suggestion": "test_types"
+  },
+  {
+    "uuid": "7fd259c1-0360-4a4a-a7b9-7a5e3942fb11",
+    "choice": "1",
+    "choice_reason": "The user's first question about the cost of a COVID test in Greece was never answered because the bot did not understand it. The last assistant reply was also irrelevant, since it discussed the incubation period rather than underlying conditions. Suggestion 1 returns to the user's unanswered question about test costs and is the most helpful and relevant. Suggestion 2 about pharmacies is unrelated to the dialogue, and Suggestion 3 is a generic fallback that does not address the user's needs.",
+    "choice_strategy": "random",
+    "choice_suggestion": "test_cost"
+  },
+  {
+    "uuid": "0c36e305-63ff-4cae-8735-36bd7047f478",
+    "choice": "4",
+    "choice_reason": "The user has twice asked about everyday measures to reduce the risk of catching or spreading COVID-19, and the assistant has not answered either time. Suggestion 4 offers information on prevention measures, which is exactly what the user wants. The other suggestions (pharmacies, underlying conditions, a generic offer of help) do not address the user's need.",
+    "choice_strategy": "llm",
+    "choice_suggestion": "ways_of_protection"
+  }
+]

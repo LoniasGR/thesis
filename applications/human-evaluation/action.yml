@@ -1,0 +1,5 @@
+name: "Build and Deploy Human Evaluation"
+runs:
+  using: "docker"
+  image: "Containerfile"
+  args:

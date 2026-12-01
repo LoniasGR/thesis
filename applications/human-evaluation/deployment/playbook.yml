@@ -1,0 +1,6 @@
+---
+- name: Deploy Docker and Nginx
+  hosts: all
+  roles:
+    - geerlingguy.docker
+    - nginxinc.nginx
