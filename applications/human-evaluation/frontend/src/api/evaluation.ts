@@ -8,7 +8,7 @@ const instance = axios.create({
 })
 
 export async function getEvaluations() {
-    const response = await instance.get<EvaluationsList>("/");
+    const response = await instance.get<EvaluationsList>("");
     if (response.status === 500) {
         throw new Error(`Failed to fetch evaluation data for: ${response.status} - ${response.statusText}`);
     }
